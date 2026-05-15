@@ -1,0 +1,2 @@
+0 = ai_generated
+1 = authentic
