@@ -1,0 +1,29 @@
+{
+  "name": "ai-fake-detection-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "backend": "node server.js",
+    "dev": "node --watch server.js",
+    "smoke-predict": "node scripts/smoke-predict.mjs",
+    "test-predict": "node scripts/test-predict.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.0.1",
+    "@google/generative-ai": "^0.21.0",
+    "@openrouter/sdk": "^0.12.35",
+    "axios": "^1.16.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "multer": "^1.4.4",
+    "openai": "^4.104.0"
+  },
+  "description": "",
+  "main": "server.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
