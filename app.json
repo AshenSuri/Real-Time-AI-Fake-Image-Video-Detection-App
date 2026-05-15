@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "AI Fake Detection",
+    "slug": "ai-fake-detection-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0f"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aifakedetection.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0a0f"
+      },
+      "package": "com.aifakedetection.app",
+      "usesCleartextTraffic": true
+    },
+    "plugins": [
+      "expo-font",
+      "expo-web-browser",
+      "expo-video",
+      "expo-splash-screen",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0a0a0f"
+        }
+      ],
+      "expo-live-activity",
+      "react-native-fast-tflite"
+    ],
+    "scheme": "aifakedetection"
+  }
+}
