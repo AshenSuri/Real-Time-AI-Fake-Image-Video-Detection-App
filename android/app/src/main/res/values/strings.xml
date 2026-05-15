@@ -1,0 +1,13 @@
+<resources>
+  <string name="app_name">AI Fake Detection</string>
+  <string name="expo_splash_screen_resize_mode" translatable="false">contain</string>
+  <string name="expo_splash_screen_status_bar_translucent" translatable="false">false</string>
+  <string name="live_detection_channel_name">Live detection</string>
+  <string name="live_detection_channel_desc">Foreground capture while live scroll detection is active</string>
+  <string name="live_detection_notification_title">Live detection active</string>
+  <string name="live_detection_notification_text">Screen frames are sampled for AI-assisted analysis. Tap Stop to end.</string>
+  <string name="live_detection_stop">Stop</string>
+  <string name="live_detection_open_app">Open app</string>
+  <string name="live_detection_overlay_disclaimer">AI-assisted probabilistic analysis, not absolute proof.</string>
+  <string name="live_detection_top_indicator_a11y">Delulu is running. Tap to return to the app.</string>
+</resources>
